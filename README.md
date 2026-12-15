@@ -4,7 +4,7 @@
 
 **Status:** Active. Runs every day for my own job search.
 
-**[▶ Try the clickable demo](https://longarmcreative.com/demos/jobbinator/)** (example data, nothing connected)
+**[▶ Try the clickable demo](https://longarmcreative.com/demos/jobbinator/)** (example data: add a job, process the inbox, skip or apply, open the drafts)
 
 ![Clicking through the Jobbinator demo](assets/jobbinator-demo.gif)
 
