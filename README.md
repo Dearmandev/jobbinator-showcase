@@ -2,6 +2,12 @@
 
 > A multi-agent job hunt assistant that surfaces only the jobs worth attention, proves they're real, and drafts tailored applications from real facts. **It never applies to or contacts anyone.**
 
+**Status:** Active. Runs every day for my own job search.
+
+**[▶ Try the clickable demo](https://longarmcreative.com/demos/jobbinator/)** (example data, nothing connected)
+
+![Clicking through the Jobbinator demo](assets/jobbinator-demo.gif)
+
 *This repository is a write-up of the design. The working code is private.*
 
 ## The problem
@@ -40,6 +46,14 @@ flowchart LR
 - **Platform-neutral core.** One data model, agents defined by model tier rather than model name, a platform contract, and a 13-case conformance suite every platform must pass.
 - **Evals with graders** for scam detection, prompt injection and "the writer invents nothing".
 - **The coordinator is the only part that writes.** Everything lands in an inbox for a person to review.
+
+## Honest limitations
+
+- So far it's been used by me and one trusted colleague, so it hasn't met many different kinds of job search yet.
+
+## Lesson
+
+Build for one, design for many. Unlike my earlier systems, I designed this one for other people from the start.
 
 ## Results
 
